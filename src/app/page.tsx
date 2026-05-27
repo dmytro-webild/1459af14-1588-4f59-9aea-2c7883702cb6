@@ -7,7 +7,7 @@ import FeatureCardTen from '@/components/sections/feature/FeatureCardTen';
 import MetricSplitMediaAbout from '@/components/sections/about/MetricSplitMediaAbout';
 import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FooterMedia from '@/components/sections/footer/FooterMedia';
-import { ArrowRightLeft, ArrowUpCircle, Atom, Banknote, Blocks, Book, BookOpen, Bot, Brain, Briefcase, Building, Building2, CalendarClock, CalendarDays, Camera, ChartBar, ChartLine, CheckCircle, CircleSlash, Cloud, Code, Dice6, DollarSign, Earth, Gauge, Globe, Group, Handshake, HardDrive, Landmark, LayoutTemplate, LifeBuoy, Lightbulb, Map, MapPin, Megaphone, MessageSquare, MonitorPlay, Network, Notebook, Package, Plug, Presentation, Puzzle, Rocket, Scale, Settings, ShieldCheck, Sliders, Sparkles, Sprout, Target, Telescope, Truck, User, UserPlus, Users, VR, Wallet, Wifi, Wrench } from "lucide-react";
+import { ArrowRightLeft, ArrowUpCircle, Atom, Banknote, Blocks, Book, BookOpen, Bot, Brain, Briefcase, Building, Building2, CalendarClock, CalendarDays, Camera, ChartBar, ChartLine, CheckCircle, CircleSlash, Cloud, Code, Dice6, DollarSign, Earth, Gauge, Globe, Group, Gamepad, Handshake, HardDrive, Landmark, LayoutTemplate, LifeBuoy, Lightbulb, Map, MapPin, Megaphone, MessageSquare, MonitorPlay, Network, Notebook, Package, Plug, Presentation, Puzzle, Rocket, Scale, Settings, ShieldCheck, Sliders, Sparkles, Sprout, Target, Telescope, Truck, User, UserPlus, Users, Wallet, Wifi, Wrench } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -218,7 +218,7 @@ export default function LandingPage() {
             {
               title: "VR Learning",              description: "Virtual reality modules providing immersive field trips, simulations, and experiential learning without geographical constraints.",              media: { imageSrc: "http://img.b2bpic.net/free-photo/female-architect-using-virtual-reality-goggles-empty-apartment-real-estate-agent-talking-with-client-background_482257-29447.jpg", imageAlt: "VR learning experience" },
               items: [
-                { icon: VR, text: "Immersive Field Trips" },
+                { icon: Gamepad, text: "Immersive Field Trips" },
                 { icon: Rocket, text: "Realistic Simulations" },
                 { icon: Globe, text: "Experiential Learning" }
               ],
