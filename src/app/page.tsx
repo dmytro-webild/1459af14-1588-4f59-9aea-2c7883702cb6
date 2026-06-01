@@ -25,7 +25,7 @@ export default function LandingPage() {
     >
       <div id="nav" data-section="nav">
         <NavbarStyleFullscreen
-          brandName="Samuel Incorporated"
+          brandName="Eirene Edu"
           navItems={[
             { name: "Home", id: "#home" },
             { name: "Framework", id: "#core-thesis" },
